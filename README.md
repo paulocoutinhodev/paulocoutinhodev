@@ -32,6 +32,7 @@ Sou estudante de **Tecnologia em Sistemas de Computação pela Universidade Fede
 ### 🚀 Projetos em Destaque
 
 * **[Sistema Web de Cadastro e Gerenciamento (Projeto em Grupo)](https://github.com/paulocoutinhodev/Projeto_em_grupo_IN2026)** — Aplicação web desenvolvida em equipe durante desafio prático de processo seletivo universitário. Conta com funcionalidades de cadastro de usuários e produtos, gerenciamento de listas e integração com API. *(Tecnologias: HTML, CSS, JavaScript e API)*
+* **[Games Retro – Loja Virtual de Games Retrô](https://github.com/paulocoutinhodev/games-retro-frontend)** — Aplicação web de e-commerce desenvolvida para compra e gerenciamento de jogos retrô. Conta com autenticação de usuários, cadastro de jogos, catálogo de produtos, carrinho de compras e operações CRUD, utilizando API simulada para manipulação de dados. *(Tecnologias: React, TypeScript, JavaScript, HTML e CSS)*
 
 
 ### 📫 Contato
